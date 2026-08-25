@@ -1,16 +1,43 @@
-## Hi there 👋
+## 👋 Hi, I’m Zeeshan
 
-<!--
-**zee7han0-dev/zee7han0-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a front-end/web developer from Faisalabad, Pakistan. I build responsive, user-friendly websites using **HTML**, **CSS**, and **JavaScript**. I recently completed a web development internship at **Xee Solutions** and I’m currently studying **ICS** at Punjab Group of Colleges.
 
-Here are some ideas to get you started:
+Long term, I’m moving towards **cybersecurity**, so I’m especially interested in writing clean, secure front-end code and learning how web apps can be built and tested more safely.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Tech Stack
+
+- **Front-End:** React, TailwindCSS, HTML5, CSS3, JavaScript (ES6+)
+- **Tools:** Git, GitHub, VS Code, Framer Motion, Vite
+- **Learning:** Basic back-end logic, databases, and security fundamentals
+
+---
+
+## 🚀 Projects
+
+Here are some of my main projects:
+
+- **Analytics-Dashboard(https://zee7han0-dev.github.io/Analytics-Dashboard-Portfolio-Project/)** – A Vercel/Linear-inspired analytics dashboard with live CoinGecko API integration, tab-switching views, Chart.js visualizations, and a mock auth system.  
+- **Haider-Express(http://haiderexpress.com/)** – An E-commerce platform concept with a focus on user experience, featuring a responsive design, product filtering, and a mock checkout flow.  
+- **Aura-Glasses-Landing_page(https://zee7han0-dev.github.io/Aura-Glasses-Portfolio-Project/)** – A high-fidelity product landing page for a concept AR glasses brand. Built with GSAP ScrollTrigger for cinematic scroll animations, sticky feature panels, and buttery-smooth parallax.
+
+More projects are coming as I keep learning and building.
+
+---
+
+## 📚 Currently Learning
+
+- Deepening my JavaScript skills (DOM manipulation, async/await, etc.)  
+- Web security basics (secure coding practices, common web vulnerabilities)  
+- Networking (DNS, Ips)
+
+---
+
+## 📬 Contact
+
+- **LinkedIn:** https://www.linkedin.com/in/zeeshan-ahmad-7681z/  
+- **Email:** zee7han0@gmail.com 
+- **Portfolio:** https://zee7han0-dev.github.io/Zeeshan-s-Portfolio/
+
+Feel free to reach out for collaborations, feedback on my code, or just to talk about web dev and security.
