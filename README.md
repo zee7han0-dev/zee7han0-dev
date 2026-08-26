@@ -14,7 +14,7 @@ Long term, I’m moving towards **cybersecurity**, so I’m especially intereste
 
 ---
 
-##🎓 Courses
+## 🎓 Courses
 -**Responsive Web Design(https://freecodecamp.org/certification/fcc-6bdcfc83-b1f4-405e-9144-c7e6712ea86d/responsive-web-design-v9)** - Earned certification in responsive web development by completing 300 hours of hands-on HTML, CSS, Flexbox, and Grid projects
 
 -**JavaScript Course(https://freecodecamp.org/certification/fcc-6bdcfc83-b1f4-405e-9144-c7e6712ea86d/javascript-v9)** - Developed dynamic, data-driven applications utilizing JavaScript, DOM manipulation, regular expressions, and modern ES6+ features.
